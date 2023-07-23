@@ -9,7 +9,7 @@ Supports:
 - Local & Online Opening Books
 - Local & Online Endgame Tablebases
 
-## Steps
+# Steps
 1. [Install Lichess-Bot](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/How-to-Install)
 2. [Create a lichess OAuth token](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/How-to-create-a-Lichess-OAuth-token)
 3. [Upgrade to a BOT account](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/Upgrade-to-a-BOT-account)
@@ -17,12 +17,12 @@ Supports:
 5. [Configure lichess-bot](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/Configure-lichess-bot)
 6. [Run lichess-bot](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/How-to-Run-lichess-bot)
 
-### Advanced options
+# Advanced options
 - [Create a custom engine](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/Create-a-custom-engine)
 
 <br />
 
-#### Acknowledgements
+# Acknowledgements
 Thanks to the Lichess team, especially T. Alexander Lystad and Thibault Duplessis for working with the LeelaChessZero team to get this API up. Thanks to the [Torom](https://github.com/Torom)made to [Torom/BotLi](https://github.com/Torom/BotLi) is original. Thanks to the [Niklas Fiekas](https://github.com/niklasf) and his [python-chess](https://github.com/niklasf/python-chess) code which allows engine communication seamlessly. In addition, the idea of this bot is based on [ShailChoksi/lichess-bot](https://github.com/ShailChoksi/lichess-bot).
-##### License
+# License
 Lichess-Bot is licensed under the BSD 2-Clause (or any later version at your option). Check out the [LICENSE file](https://github.com/M-DinhHoangViet/Lichess-Bot/blob/main/LICENSE) for the full text.
