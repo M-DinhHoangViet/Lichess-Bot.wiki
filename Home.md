@@ -13,7 +13,6 @@ Supports:
 1. [Install Lichess-Bot](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/How-to-Install)
 2. [Create a lichess OAuth token](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/How-to-create-a-Lichess-OAuth-token)
 4. [Setup the engine](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/Setup-the-engine)
-5. [Configure lichess-bot](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/Configure-lichess-bot)
 6. [Upgrade and Run BOT account](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/How-to-Run-lichess-bot)
 
 # Advanced options
