@@ -15,8 +15,6 @@ Supports:
 4. [Setup the engine](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/Setup-the-engine)
 6. [Upgrade and Run BOT account](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/How-to-Run-lichess-bot)
 
-# Advanced options
-- [Create a custom engine](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/Create-a-custom-engine)
 
 <br />
 
