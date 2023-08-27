@@ -16,19 +16,22 @@ books:
 ```
 A corresponding `engine: opening_books:` section could look like this:
 ```yaml
-  opening_books:
-    enabled: true
-    books:
-      bullet:
-        - "Goi"
-      white:
-        - "Perfect"
-        - "Goi"
-#     black:
-#       - "BlackBook"
-      standard:
-        - "Cerebellum" 
-#     chess960:
-#       - "Chess960Book"
-    selection: "weighted_random"
+opening_books:
+  enabled: true
+  priority: 400
+  books:
+    bullet_white:
+      selection: uniform_random
+      names:
+        - Goi
+    bullet_black:
+      selection: best_move
+      names:
+        - Goi
+        - Cerebellum
+    standard:
+      selection: weighted_random
+      max_depth: 8
+      names:
+        - Cerebellum
 ```
