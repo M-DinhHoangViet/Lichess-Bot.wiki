@@ -11,7 +11,7 @@ Supports:
 - Supports custom opening books and engines depending on color, time control and Lichess chess variant.
 
 # Steps
-1. [Install Lichess-Bot](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/Install-Lichess%E2%80%90Bot)
+1. [Install Lichess-Bot](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/Install-Lichess-Bot)
 2. [Create a lichess OAuth token](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/How-to-create-a-Lichess-OAuth-token)
 4. [Setup the engine](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/Setup-the-engine)
 6. [Upgrade and Run BOT account](https://github.com/M-DinhHoangViet/Lichess-Bot/wiki/How-to-Run-lichess-bot)
